@@ -20,13 +20,12 @@
 
 ---
 
-### 🧑‍💻 About Me
+### About Me
 
-- 🔭 focused on **web development &amp; cybersecurity**
-- 🛡️ deep-diving into **ethical hacking, CTFs &amp; vulnerability research**
-- 🌱 building **secure, scalable web applications**
-- 🌀 mainlining **[OdysseySearch](https://github.com/NikolisSec/OdysseySearch)** - a terminal torrent searcher that pipes everything through Real-Debrid
-- 🧰 running a **homelab** with self-hosted services and containers
+-  focused on **web development &amp; cybersecurity**
+-  deep-diving into **ethical hacking, CTFs &amp; vulnerability research**
+-  building **secure, scalable web applications**
+-  running a **homelab** with self-hosted services and containers
 
 ### ⚙️ Technologies &amp; Tools
 
