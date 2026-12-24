@@ -27,7 +27,7 @@
 -  building **secure, scalable web applications**
 -  running a **homelab** with self-hosted services and containers
 
-### ⚙️ Technologies &amp; Tools
+### Technologies &amp; Tools
 
 <table align="center">
 <tr>
@@ -62,7 +62,7 @@
 </tr>
 </table>
 
-### 📊 GitHub Analytics
+### GitHub Analytics
 
 <p align="center">
   <a href="https://github.com/NikolisSec?tab=followers"><img src="https://img.shields.io/github/followers/NikolisSec?style=for-the-badge&label=Followers&color=58A6FF" alt="Followers"/></a>
