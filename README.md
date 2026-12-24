@@ -22,7 +22,7 @@
 
 ### About Me
 
--  focused on **web development &amp; cybersecurity**
+-  focused on **web development, cybersecurity &amp; ps5 jailbreaks**
 -  deep-diving into **ethical hacking, CTFs &amp; vulnerability research**
 -  building **secure, scalable web applications**
 -  running a **homelab** with self-hosted services and containers
